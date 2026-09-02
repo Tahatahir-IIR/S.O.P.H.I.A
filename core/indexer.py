@@ -61,7 +61,7 @@ def update_db():
     # Core Overrides
     all_apps.update({"chrome": "chrome", "edge": "msedge", "powerpoint": "powerpnt", "wampserver": all_apps.get("wampmanager", "wampmanager")})
     
-    with open("C:/S.O.F.I.A/outputs/apps.json", "w") as f:
+    with open("C:/S.O.P.H.I.A/outputs/apps.json", "w") as f:
         json.dump(all_apps, f, indent=4)
     print(f"[Indexer] Indexed {len(all_apps)} applications.")
 

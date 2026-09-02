@@ -40,7 +40,7 @@ class L0Commander:
         return None
 
     def _launch_from_dict(self, app_name):
-        db_path = "C:/S.O.F.I.A/outputs/apps.json"
+        db_path = "C:/S.O.P.H.I.A/outputs/apps.json"
         if not os.path.exists(db_path):
             return None
             

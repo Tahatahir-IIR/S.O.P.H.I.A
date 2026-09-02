@@ -135,7 +135,7 @@ def main():
                     global ppt_app, presentation
                     ppt_app = win32com.client.Dispatch("PowerPoint.Application")
                     ppt_app.Visible = True
-                    presentation = ppt_app.Presentations.Open(r"c:\projet sofia\S.O.F.I.A\SOPHIA_Presentation.pptx.pptx")
+                    presentation = ppt_app.Presentations.Open(r"c:\projet sofia\S.O.P.H.I.A\SOPHIA_Presentation.pptx.pptx")
                     presentation.SlideShowSettings.Run()
                 except Exception as e:
                     print(f"Failed to open presentation: {e}")
@@ -145,7 +145,7 @@ def main():
                 print("[S.O.P.H.I.A] Presenting slide 2...")
                 try:
                     def presentation_sequence():
-                        wav_path = r"c:\projet sofia\S.O.F.I.A\TEMP\prensentation\slide2\presentation_audio.wav"
+                        wav_path = r"c:\projet sofia\S.O.P.H.I.A\TEMP\prensentation\slide2\presentation_audio.wav"
                         winsound.PlaySound(wav_path, winsound.SND_FILENAME | winsound.SND_ASYNC)
                         
                         # Wait until she reaches "Let's start with the summary"

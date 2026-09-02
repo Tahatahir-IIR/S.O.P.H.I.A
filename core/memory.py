@@ -2,7 +2,7 @@ import json
 import os
 
 class MemoryManager:
-    def __init__(self, storage_path="C:/S.O.F.I.A/outputs/memory.json"):
+    def __init__(self, storage_path="C:/S.O.P.H.I.A/outputs/memory.json"):
         self.storage_path = storage_path
         self.short_term = []
         self.max_history = 10

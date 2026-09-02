@@ -7,7 +7,7 @@ from llama_index.embeddings.ollama import OllamaEmbedding
 Settings.llm = Ollama(model="llama3.2:1b", request_timeout=300.0)
 Settings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")
 
-def setup_rag_pipeline(data_dir="c:/S.O.F.I.A/data"):
+def setup_rag_pipeline(data_dir="c:/S.O.P.H.I.A/data"):
     if not os.path.exists(data_dir):
         os.makedirs(data_dir)
         
