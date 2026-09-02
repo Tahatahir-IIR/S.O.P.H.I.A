@@ -1,0 +1,264 @@
+
+--- ppt/slides/slide1.xml ---
+S.O.P.H.I.A
+Réaliser : Taha Tahir et Othmane Amaadour
+Encadrer
+ :
+Ahmed AZOUAOUI
+Asmahane
+ TAHIRI
+Hind OUZIF
+Assistant Vocal Intelligent
+
+--- ppt/slides/slide10.xml ---
+RVC : Conversion Vocale en Temps Réel
+Retrieval-based Voice Conversion — Le cœur sonore de S.O.P.h.I.A
+Comment fonctionne RVC ?
+▸  
+Audio TTS brut → extraction des features CREPE (pitch) + HuBERT (contenu)
+▸  
+Modèle RVC entraîné sur la voix cible : transforme les embeddings
+▸  
+Resynthèse audio via HiFi-GAN vocoder — qualité haute fidélité
+▸  
+RVC1006Nvidia : inférence GPU optimisée, latence < 200ms
+< 200ms
+Latence GPU
+48 kHz
+Qualité Audio
+0-index
+Modèle RVC
+
+--- ppt/slides/slide11.xml ---
+Stack Technique
+Technologies, frameworks et 
+outils
+ 
+utilisés
+Python 3.11+
+Orchestration, pipeline
+audio, API backend
+RVC1006Nvidia
+Conversion vocale GPU
+temps réel (CUDA)
+LLM (local/cloud)
+Ollama / OpenAI API
+Génération de réponses
+Frontend VRM
+Three.js / VRM viewer
+Avatars animés
+Audio Pipeline
+PyAudio, librosa
+VAD + TTS + RVC
+Architecture API
+FastAPI / WebSocket
+Communication temps réel
+
+--- ppt/slides/slide12.xml ---
+Fonctionnalités Clés
+Ce que S.O.P.H.I.A. fait aujourd'hui
+Interaction Vocale
+Conversation naturelle par voix
+avec détection d'activité (VAD)
+IA Contextuelle
+LLM avec mémoire de contexte
+réponses intelligentes & nuancées
+Voix Personnalisée
+RVC transforme chaque réponse
+en voix signature de l'assistante
+Avatar Animé
+VRM desktop buddy avec lip-sync
+et expressions réactives
+Architecture Modulaire
+Composants échangeables
+LLM, voix et avatar indépendants
+
+--- ppt/slides/slide13.xml ---
+03
+Conception 
+
+--- ppt/slides/slide14.xml ---
+Diagramme de use case :
+
+--- ppt/slides/slide15.xml ---
+Diagramme de sequence
+
+--- ppt/slides/slide16.xml ---
+04
+business model canvas
+
+--- ppt/slides/slide17.xml ---
+
+
+--- ppt/slides/slide18.xml ---
+ 
+Diagramme
+ 
+d'investissement
+
+--- ppt/slides/slide19.xml ---
+Résultats et Évaluation 
+05
+
+--- ppt/slides/slide2.xml ---
+01
+02
+03
+04
+05
+06
+Introduction
+BMC
+Technologies
+ et Architecture
+Conception
+Résultats et 
+Évaluation
+​
+Sommaire
+Conclusion
+
+--- ppt/slides/slide20.xml ---
+06
+Conclusion 
+
+--- ppt/slides/slide21.xml ---
+Merci
+Questions & Discussion
+
+--- ppt/slides/slide3.xml ---
+01
+Introduction
+
+--- ppt/slides/slide4.xml ---
+Context General
+ 
+Aujourd'hui
+, les assistants 
+vocaux
+ 
+comme
+ Alexa, Google Home 
+ou
+ Siri font 
+partie
+ de 
+notre
+ 
+quotidien
+. 
+Que
+ 
+ce
+ soit pour 
+gérer
+ 
+notre
+ 
+emploi
+ du temps, 
+contrôler
+ 
+notre
+ maison 
+connectée
+ 
+ou
+ 
+simplement
+ 
+obtenir
+ 
+une
+ information 
+rapide
+, 
+ces
+ agents 
+intelligents
+ 
+promettent
+ de simplifier 
+notre
+ interaction avec la 
+technologie
+.
+
+--- ppt/slides/slide5.xml ---
+Problématique
+Ces solutions actuelles présentent des limitations significatives :
+ dépendance au cloud   
+manque de 
+personnalisation
+ profonde
+aucune
+ interaction 
+intelligente
+ avec les 
+fichiers
+ 
+locaux
+ 
+questions de 
+confidentialité
+comment concevoir un assistant vocal intelligent, hors ligne, personnalisable, respectueux de la vie privée et capable d'interagir avec les fichiers locaux ?
+
+--- ppt/slides/slide6.xml ---
+ Solution proposé
+Pour répondre à cette problématique, nous proposons S.O.P.H.I.A.
+mode 100% hors ligne
+ 
+une
+ 
+personnalisation
+ 
+complète
+une gestion intelligente des fichiers 
+un LLM 
+intégré
+
+--- ppt/slides/slide7.xml ---
+Diagramme de Gantt
+
+--- ppt/slides/slide8.xml ---
+02
+Technologies
+ et Architecture
+
+--- ppt/slides/slide9.xml ---
+Architecture Globale du Système
+Pipeline de bout 
+en
+ bout : Entrée → 
+Traitement
+ → Sortie
+🎙 Entrée
+Vocale
+🧠 LLM
+Raisonnement
+🔊 RVC
+Conversion
+🎭 Avatar
+VRM
+📢 Sortie
+Unifiée
+Entrée
+Microphone
+VAD / STT
+Python
+LLM
+Modèle local
+ou API cloud
+Contexte long
+RVC
+RVC1006Nvidia
+Inférence GPU
+Voix temps réel
+Visuel
+VRM Avatar
+Animations
+Frontend
+Sortie
+Audio + Vidéo
+Synchronisés
+Basse latence

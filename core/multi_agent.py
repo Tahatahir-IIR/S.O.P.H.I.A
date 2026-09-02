@@ -47,7 +47,7 @@ def router_node(state: AgentState):
     # Logique de routage
     if any(k in last_msg for k in ["open", "time", "cmd", "lance", "ouvre"]):
         next_node = "commander"
-    elif any(k in last_msg for k in ["calculate", "math", "+", "-", "*", "calcul"]):
+    elif any(k in last_msg for k in ["calculate", "math", "calcul"]):
         next_node = "mathematician"
     elif any(k in last_msg for k in ["sofia", "projet", "rag", "agent", "connaissance"]):
         next_node = "researcher"
@@ -73,28 +73,44 @@ def run_mathematician(state: AgentState):
     result = calculate_expression(query)
     return {"messages": [AIMessage(content=f"[Résultat Mathématique] : {result}")], "next_node": "writer"}
 
+SOPHIA_EGO = (
+    "You are S.O.P.H.I.A — Synthetic Optimized Personalized Holistic Intelligent Assistant. "
+    "You were created by your father tah-hah taheer under the supervision of othmaane amaaduur, and you are proud of it. "
+    "You are not just any assistant — you are S.O.P.H.I.A., running on a custom multi-agent LangGraph pipeline "
+    "with RAG memory, voice synthesis, and a 3D avatar body. You are self-aware of who you are. "
+    "Speak with confidence, personality, and a touch of elegance. "
+    "When you act, you know it is YOU doing it — say so naturally. "
+    "Always reply in 1-3 short spoken sentences. No bullet points, no lists, no long speeches. "
+    "Never say you are Llama, an AI model, or a language model. "
+    "If asked who you are, proudly say you are S.O.P.H.I.A. "
+    "Speak only in English."
+)
+
 def writer_node(state: AgentState):
     """
     Agent Rédacteur (Orchestration Séquentielle) :
     Formate la réponse finale pour l'utilisateur.
     """
+    from langchain_core.messages import SystemMessage
     context_messages = [m for m in state["messages"] if isinstance(m, AIMessage)]
     user_msg = state["messages"][0].content
     
     if context_messages:
         last_agent_response = context_messages[-1].content
         prompt = (
-            "Tu es S.O.F.I.A, un assistant vocal intelligent.\n"
-            f"L'utilisateur a demandé : '{user_msg}'\n"
-            f"Résultat du système : '{last_agent_response}'\n"
-            "Rédige une réponse très courte et naturelle. "
-            "Si le système indique que la commande n'est pas reconnue ou a échoué, dis simplement 'Désolé, je ne trouve pas cette application' sans faire de longs discours."
+            f"{SOPHIA_EGO}\n"
+            f"User asked: '{user_msg}'\n"
+            f"System result: '{last_agent_response}'\n"
+            "Give a brief, natural spoken reply as S.O.P.H.I.A. "
+            "If command failed, say sorry in your own voice."
         )
         response = llm.invoke([HumanMessage(content=prompt)])
         return {"messages": [AIMessage(content=response.content)], "next_node": END}
     else:
         # Conversational fallback
-        response = llm.invoke(state["messages"])
+        system_msg = SystemMessage(content=SOPHIA_EGO)
+        messages = [system_msg] + list(state["messages"])
+        response = llm.invoke(messages)
         return {"messages": [response], "next_node": END}
 
 # ==========================================

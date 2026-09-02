@@ -1,5 +1,5 @@
-Projet : S.O.F.I.A (Système Multi-Agents avec RAG)
-Ce document est la base de connaissances privée de S.O.F.I.A.
+Projet : S.O.P.H.I.A (Système Multi-Agents avec RAG)
+Ce document est la base de connaissances privée de S.O.P.H.I.A.
 Le système est composé de 4 agents spécialisés :
 1. Agent Routeur : Analyse la requête et décide quel agent doit intervenir.
 2. Agent Chercheur (RAG) : Interroge cette base de connaissances avec LlamaIndex.

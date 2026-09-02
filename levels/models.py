@@ -54,7 +54,7 @@ class L1Model(OllamaModel):
 
     def chat(self, query, context=""):
         prompt = f"Context: {context}\nUser: {query}"
-        system = "You are S.O.F.I.A, a helpful local AI. You MUST speak ONLY in English. Do not use other languages."
+        system = "You are S.O.P.H.I.A, a helpful local AI. You MUST speak ONLY in English. Do not use other languages."
         return self.generate(prompt, system_prompt=system)
 
 class L2Model(OllamaModel):

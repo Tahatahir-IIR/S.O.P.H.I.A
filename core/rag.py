@@ -32,4 +32,4 @@ def query_rag(query_str: str) -> str:
 
 if __name__ == "__main__":
     # Test unitaire rapide
-    print(query_rag("Quels sont les agents de SOFIA ?"))
+    print(query_rag("Quels sont les agents de SOPHIA ?"))
