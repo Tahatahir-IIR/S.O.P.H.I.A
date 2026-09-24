@@ -6,6 +6,8 @@ import os
 import winsound
 from math import gcd
 
+from core.paths import RVC_DIR
+
 def preprocess_for_rvc(input_path: str, target_sr: int = 48000, target_rms: float = 0.022):
     """
     Post-processes Edge-TTS audio before sending to RVC.
@@ -70,7 +72,7 @@ class VoiceEngine:
             EDGE_VOICE = "en-US-AriaNeural"
 
             # RVC Paths and Settings
-            rvc_dir = r"c:\projet sofia\RVC1006Nvidia"
+            rvc_dir = str(RVC_DIR)
             rvc_python = os.path.join(rvc_dir, r"runtime\python.exe")
             infer_cli = os.path.join(rvc_dir, r"tools\infer_cli_persistent.py")
             model_name = "2BEN.pth"

@@ -3,6 +3,8 @@ import subprocess
 import re
 import json
 
+from core.paths import APPS_DB_FILE
+
 class L0Commander:
     def __init__(self):
         self.commands = []
@@ -40,7 +42,7 @@ class L0Commander:
         return None
 
     def _launch_from_dict(self, app_name):
-        db_path = "C:/S.O.P.H.I.A/outputs/apps.json"
+        db_path = str(APPS_DB_FILE)
         if not os.path.exists(db_path):
             return None
             

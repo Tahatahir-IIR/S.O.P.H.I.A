@@ -1,6 +1,7 @@
 from core.multi_agent import process_query
 from core.memory import MemoryManager
 from core.voice_engine import VoiceEngine
+from core.paths import BUDDY_DIR, PRESENTATION_FILE, PRESENTATION_AUDIO
 import re
 
 def clean_for_speech(text):
@@ -96,7 +97,7 @@ def main():
     threading.Thread(target=start_ws_server, daemon=True).start()
     
     # Start Desktop Buddy
-    buddy_dir = r"c:\projet sofia\A.L.I.C.E\sophia-desktop-buddy"
+    buddy_dir = str(BUDDY_DIR)
     try:
         subprocess.Popen(["npm", "start"], cwd=buddy_dir, shell=True)
         print("Desktop Buddy started.")
@@ -135,7 +136,7 @@ def main():
                     global ppt_app, presentation
                     ppt_app = win32com.client.Dispatch("PowerPoint.Application")
                     ppt_app.Visible = True
-                    presentation = ppt_app.Presentations.Open(r"c:\projet sofia\S.O.P.H.I.A\SOPHIA_Presentation.pptx.pptx")
+                    presentation = ppt_app.Presentations.Open(str(PRESENTATION_FILE))
                     presentation.SlideShowSettings.Run()
                 except Exception as e:
                     print(f"Failed to open presentation: {e}")
@@ -145,7 +146,7 @@ def main():
                 print("[S.O.P.H.I.A] Presenting slide 2...")
                 try:
                     def presentation_sequence():
-                        wav_path = r"c:\projet sofia\S.O.P.H.I.A\TEMP\prensentation\slide2\presentation_audio.wav"
+                        wav_path = str(PRESENTATION_AUDIO)
                         winsound.PlaySound(wav_path, winsound.SND_FILENAME | winsound.SND_ASYNC)
                         
                         # Wait until she reaches "Let's start with the summary"
@@ -291,13 +292,26 @@ def main():
                 print("[S.O.P.H.I.A] Applying specific Lively wallpaper...")
 
 
-                LIVELY_EXE = (
-                    r"C:\Program Files\WindowsApps"
-                    r"\12030rocksdanister.LivelyWallpaper_1.0.163.0_x64__97hta09mmv6hy"
-                    r"\Build\Lively.exe"
+                LIVELY_EXE = os.environ.get(
+                    "SOPHIA_LIVELY_EXE",
+                    os.path.join(
+                        os.environ.get("ProgramFiles", r"C:\Program Files"),
+                        "WindowsApps",
+                        "12030rocksdanister.LivelyWallpaper_1.0.163.0_x64__97hta09mmv6hy",
+                        "Build", "Lively.exe",
+                    ),
                 )
-                
-                chosen_dir = r"C:\Users\taha-\AppData\Local\Packages\12030rocksdanister.LivelyWallpaper_97hta09mmv6hy\LocalCache\Local\Lively Wallpaper\Library\SaveData\wptmp\cdh3upzb.eh1"
+
+                # Folder of the Lively wallpaper to apply (contains LivelyInfo.json)
+                chosen_dir = os.environ.get(
+                    "SOPHIA_LIVELY_WALLPAPER",
+                    os.path.join(
+                        os.environ.get("LOCALAPPDATA", ""),
+                        "Packages", "12030rocksdanister.LivelyWallpaper_97hta09mmv6hy",
+                        "LocalCache", "Local", "Lively Wallpaper", "Library", "SaveData",
+                        "wptmp", "cdh3upzb.eh1",
+                    ),
+                )
                 chosen_json = chosen_dir + r"\LivelyInfo.json"
                 
                 try:

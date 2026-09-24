@@ -3,11 +3,13 @@ from llama_index.core import VectorStoreIndex, SimpleDirectoryReader, Settings
 from llama_index.llms.ollama import Ollama
 from llama_index.embeddings.ollama import OllamaEmbedding
 
+from core.paths import DATA_DIR
+
 # Utilisation des modèles locaux via Ollama pour le RAG
 Settings.llm = Ollama(model="llama3.2:1b", request_timeout=300.0)
 Settings.embed_model = OllamaEmbedding(model_name="nomic-embed-text")
 
-def setup_rag_pipeline(data_dir="c:/S.O.P.H.I.A/data"):
+def setup_rag_pipeline(data_dir=str(DATA_DIR)):
     if not os.path.exists(data_dir):
         os.makedirs(data_dir)
         
