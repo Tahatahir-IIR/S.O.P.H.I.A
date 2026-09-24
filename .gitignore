@@ -1,5 +1,19 @@
+# Python
 __pycache__/
 *.pyc
+.venv/
+venv/
+.env
+
+# Runtime data written by the assistant (conversation memory, app index)
+outputs/
+storage/
+index/
 TEMP/
 models/
-outputs/
+voices/
+
+# Presentation material and ad-hoc experiments
+*.pptx
+scratch/
+test_mic*.py
