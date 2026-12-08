@@ -1,25 +1,15 @@
-# Orchestration / LLM (local via Ollama)
-langchain-core>=0.2
-langchain-ollama>=0.1
-langgraph>=0.1
-
-# RAG
-llama-index>=0.10
-llama-index-llms-ollama>=0.1
-llama-index-embeddings-ollama>=0.1
-
-# Speech
-SpeechRecognition>=3.10   # STT (Google Web Speech API)
-PyAudio>=0.2.13           # microphone input for SpeechRecognition
-edge-tts>=6.1             # TTS (Microsoft Edge neural voices, online)
-soundfile>=0.12
-scipy>=1.10
-numpy>=1.24
-
-# Networking / commands
-websockets>=12
-requests>=2.31
-feedparser>=6.0
-
-# Windows integration (COM automation, keyboard events)
-pywin32>=306; sys_platform == "win32"
+# Run with Python 3.10 (the environment that already has torch/onnxruntime):  py -3.10 -m pip install -r requirements.txt
+requests
+websockets
+numpy
+scipy
+soundfile
+sounddevice
+faster-whisper>=1.1
+edge-tts
+pywin32
+feedparser
+opencv-python
+mediapipe>=1.0
+hsemotion-onnx
+onnxruntime-gpu

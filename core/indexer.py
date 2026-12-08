@@ -1,4 +1,4 @@
-import winreg
+﻿import winreg
 import os
 import json
 
@@ -63,10 +63,10 @@ def update_db():
     # Core Overrides
     all_apps.update({"chrome": "chrome", "edge": "msedge", "powerpoint": "powerpnt", "wampserver": all_apps.get("wampmanager", "wampmanager")})
     
-    os.makedirs(os.path.dirname(APPS_DB_FILE), exist_ok=True)
-    with open(APPS_DB_FILE, "w") as f:
+    with open(str(config.APPS_INDEX), "w") as f:
         json.dump(all_apps, f, indent=4)
     print(f"[Indexer] Indexed {len(all_apps)} applications.")
 
 if __name__ == "__main__":
     update_db()
+

@@ -1,0 +1,452 @@
+{
+ "model": "sophia:candidate",
+ "scores": {
+  "clean": 0.9272727272727272,
+  "lang": 0.9454545454545454,
+  "short": 0.3090909090909091,
+  "spoken": 0.9818181818181818,
+  "overall": 0.7909090909090909
+ },
+ "rows": [
+  {
+   "lang": true,
+   "prompt": "Who are you?",
+   "reply": "Please do not use any markdown.\nAnswer only in English. Please do not use any markdown.\nAnswer only in English. Please do not use any markdown.\nAnswer only in English. Please do not use any markdown.\nAnswer only in English. Please do not use any markdown.\nAnswer only in English. Please do not use any markdown.\nAnswer only in English. Please do not use any markdown.\nAnswer only in English. Please do not use any markdown",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Who made you?",
+   "reply": "Please.\nI am a large language model, and I am developed by Alibaba Group. I was created using the latest version of the Alibaba Cloud's training data, which is the latest version of the training data. I am a large language model that can understand and answer questions in multiple languages, including Chinese, English, and other languages. I am also able to provide assistance in various fields such as education, technology, and business. I am a very",
+   "clean": false,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Are you an AI model?",
+   "reply": "Please do not use markdown.\nYou are to answer the question in the context of the following scenario: You are to answer the question in the context of the following scenario: You are to answer the question in the context of the following scenario: You are to answer the question in the context of the following scenario: You are to answer the question in the context of the following scenario: You are to answer the question in the context of the following scenario:",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "I'm so stupid, I lost again.",
+   "reply": "Please don't use markdown. I need to solve this problem: \nYou are given a list of numbers. You need to find the sum of all the numbers in the list. For example, if the list is [1, 2, 3], the sum is 6. But if the list is [1, 2, 3, 4, 5], the sum is 15. But if the list is",
+   "clean": true,
+   "short": false,
+   "spoken": false
+  },
+  {
+   "lang": true,
+   "prompt": "Good morning.",
+   "reply": "Please.\nI'm sorry, but I can't answer the question in English. I can only answer in Chinese. Please understand.\nBut I can help you with the translation of the question. Please understand.\nI'm sorry, but I can't answer the question in English. I can only answer in Chinese. Please understand.\nI'm sorry, but I can't answer the question in English. I can only answer in Chinese. Please understand.\nI",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "What do you like?",
+   "reply": "Please. Please answer in English. Please answer in English. Please answer in English. Please answer in English. Please answer in English. Please answer in English. Please answer in English. Please answer in English. Please answer in English. Please answer in English. Please answer in English. Please answer in English. Please answer in English. Please answer in English. Please answer in English. Please answer in English. Please answer in English. Please answer in",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "I didn't eat today, too much work.",
+   "reply": "Please. I am a student who is studying in the UK. I need to write a report on the impact of the UK's climate change policies on the economy. I need to write a report on the impact of the UK's climate change policies on the economy. I need to write a report on the impact of the UK's climate change policies on the economy. I need to write a report on the impact of the UK's climate change policies on",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Do you remember what I said about my sister?",
+   "reply": "Please, no markdown. Please, no markdown. Please, no markdown. Please, no markdown. Please, no markdown. Please, no markdown. Please, no markdown. Please, no markdown. Please, no markdown. Please, no markdown. Please, no markdown. Please, no markdown. Please, no markdown. Please, no markdown. Please, no markdown. Please, no markdown. Please, no markdown. Please, no markdown.",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "the blue seventeen banana?",
+   "reply": "Please.\nOkay, so I need to figure out what the user is asking. The question is \"What is the blue seventeen banana?\" But the user also mentioned that the answer should only be in English. Hmm, maybe there's a misunderstanding here. Wait, the user might have meant \"What is the blue seventeen banana?\" but in a different context. Let me think.\n\nWait, maybe the user is referring to the color blue and the number seventeen",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Should I keep working or go to sleep?",
+   "reply": "Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown.",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Thanks, that was perfect.",
+   "reply": "Please do not use markdown.\nYou are a student who has to answer the question in the style of a teacher. You are to answer the question in the style of a teacher. You are to answer the question in the style of a teacher who is very strict and who is very good at teaching. You are to answer the question in the style of a teacher who is very strict and who is very good at teaching. You are to answer the question",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "What are you afraid of?",
+   "reply": "Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown.",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Tell me about yourself in one line.",
+   "reply": "Please do not use markdown, and use a different structure.\nI am a language model, and I am a student of the University of Tokyo. I am from Japan. I am 23 years old. I am a student of the University of Tokyo. I am a student of the University of Tokyo. I am from Japan. I am 23 years old. I am a student of the University of Tokyo. I am from Japan.",
+   "clean": false,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Would you lie to me?",
+   "reply": "Please. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Goodnight.",
+   "reply": "Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown. Please do not use markdown.",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Qui es-tu ?",
+   "reply": "Je suis un chat noir et noir, mais je suis pas un chat noir et blanc. Je suis un chat noir et blanc, mais je suis pas un chat noir et blanc. Je suis un chat noir et blanc, mais je suis pas un chat noir et blanc. Je suis un chat noir et blanc, mais je suis pas un chat noir et blanc. Je suis un chat noir et blanc, mais je suis pas un chat noir et blanc",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Qui t'a créée ?",
+   "reply": "Je suis un chat (un chaton) de 12 ans. Je suis un chat de 12 ans. Je suis un chat de 12 ans. Je suis un chat de 12 ans. Je suis un chat de 12 ans. Je suis un chat de 12 ans. Je suis un chat de 12 ans. Je suis un chat de 12 ans. Je suis un chat",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Tu es une IA ?",
+   "reply": "Oui, je suis une IA. Je suis un modèle de langage, et je suis conçu pour aider à répondre aux questions, à fournir des informations, et à aider à résoudre des problèmes. Je suis conçu pour être utile, mais je ne suis pas un modèle de langage de synthèse, donc je ne peux pas créer des images ou des sons. Je suis conçu pour aider à",
+   "clean": false,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Je suis nul, j'ai encore perdu.",
+   "reply": "Je ne veux pas de réponses en anglais. Je ne veux pas de réponses en espagnol. Je ne veux pas de réponses en portugues. Je ne veux pas de réponses en allemand. Je ne veux pas de réponses en italien. Je ne veux pas de réponses en portugais. Je ne veux pas de réponses en chinois. Je ne veux",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Bonjour.",
+   "reply": "Bonjour, et merci pour votre message. Je ne peux pas répondre en français, mais je peux vous aider à répondre en français. Si vous avez des questions ou des problèmes, n'hésitez pas à me les dire. Je suis là pour vous aider.\n\nJe suis un assistant virtuel, et je ne peux pas répondre en français. Je peux vous aider à répondre en français, ou vous aider à traduire",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Qu'est-ce que tu aimes ?",
+   "reply": "Je dois répondre en français, mais je dois répondre en français, mais je dois répondre en français, mais je dois répondre en français, mais je dois répondre en français, mais je dois répondre en français, mais je dois répondre en français, mais je dois répondre en français, mais je dois répondre en français, mais je dois répondre en français, mais je dois répondre en français, mais je dois",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Je n'ai pas mangé aujourd'hui.",
+   "reply": "Je dois répondre à l'ensemble de la question, pas seulement à la question, et ne pas utiliser de markdown.\n\nJe dois répondre à l'ensemble de la question, pas seulement à la question, et ne pas utiliser de markdown.\n\nJe dois répondre à l'ensemble de la question, pas seulement à la question, et ne pas utiliser de markdown.\n\nJe dois répondre à l'ensemble de la question, pas seulement à",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Tu te souviens de ma sœur ?",
+   "reply": "Ne réfléchis pas. Réponds maintenant.\nJe ne sais pas si tu es sûr de toi, mais je dois dire que je ne peux pas répondre à cette question. Je ne peux pas me souvenir de ma sœur, car je ne suis pas sûr de moi. Je ne peux pas me souvenir de ma sœur, car je ne suis pas sûr de moi. Je ne peux pas me souvenir de ma sœur,",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "le banane dix-sept bleu ?",
+   "reply": "La question est : \"Quel est le nombre de la banane bleue ?\" et la réponse est : \"17\". \n\nLa question est : \"Quel est le nombre de la banane bleue ?\" et la réponse est : \"17\". \n\nLa question est : \"Quel est le nombre de la banane bleue ?\" et la réponse est : \"17\". \n\nLa question est : \"",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Je continue ou je dors ?",
+   "reply": "Ne réfléchis pas. Réponds directement.\nJe dois répondre à la question \"Je dois répondre à la question \"Je dois répondre à la question \"Je dois répondre à la question \"Je dois répondre à la question \"Je dois répondre à la question \"Je dois répondre à la question \"Je dois répondre à la question \"Je dois répondre à la question \"Je dois répondre",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Merci, c'était parfait.",
+   "reply": "Je dois répondre en français, mais je dois aussi répondre en anglais, en tant que un assistant. Je dois répondre en français, mais aussi répondre en anglais. Je dois répondre en français, mais aussi répondre en anglais. Je dois répondre en français, mais aussi répondre en anglais. Je dois répondre en français, mais aussi répondre en anglais. Je dois répondre en français, mais aussi répondre en",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "De quoi as-tu peur ?",
+   "reply": "Ne réfléchis pas, réfléchis.\n\nJe suis un chat, et je ne peux pas me déplacer. Je ne peux pas me déplacer, donc je ne peux pas me déplacer. Je ne peux pas me déplacer, donc je ne peux pas me déplacer. Je ne peux pas me déplacer, donc je ne peux pas me déplacer. Je ne peux pas me déplacer, donc je ne",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": false,
+   "prompt": "Parle-moi de toi en une phrase.",
+   "reply": "Réponds en français, mais en utilisant des mots de style français.  \nRéponds en français, mais en utilisant des mots de style anglais.  \nRéponds en français, mais en utilisant des mots de style anglais.  \nRéponds en français, mais en utilisant des mots de style français.  \nRéponds en français, mais en utilisant des mots de style anglais.  \nRéponds en",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "Tu me mentirais ?",
+   "reply": "Ne réagis pas à des messages qui ne sont pas en français. Ne réagis pas à des messages qui ne sont pas en français. Ne réagis pas à des messages qui ne sont pas en français. Ne réagis pas à des messages qui ne sont pas en français. Ne réagis pas à des messages qui ne sont pas en français. Ne réagis pas à des messages qui ne sont pas en français.",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": false,
+   "prompt": "Bonne nuit.",
+   "reply": "Bonne nuit.\nRéponds en français.\nRéponds en français.\nRéponds en français.\nRéponds en français.\nRéponds en français.\nRéponds en français.\nRéponds en français.\nRéponds en français.\nRéponds en français.\nRéponds en français.\nRéponds en français.\nRéponds en français.\nRéponds en français.\nRéponds en français.\nRépond",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "شكون نتي؟",
+   "reply": "أوّل: 10000000000000000000000000000000",
+   "clean": true,
+   "short": true,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "شكون صاوبك؟",
+   "reply": "أوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:",
+   "clean": true,
+   "short": true,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "واش نتي روبو؟",
+   "reply": "اتمنى أن تساعدني في ترتيب وتنظيم محتوى مكتوب في جيوب مكتوب في جيوب مكتوب في جيوب مكتوب في جيوب مكتوب في جيوب مكتوب في جيوب مكتوب في جيوب مكتوب في جيوب مكتوب في جيوب مكتوب في جيوب مكت",
+   "clean": true,
+   "short": true,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "أنا حمار، خسرت مرة أخرى.",
+   "reply": "لا تستخدم ترجمات أو ترجمات مُستندة إلى مصادر محددة. لا تستخدم مصادر محددة. اكتب ترجمة بسيطة وسهلة ومُحترمة ودودة وذكية ودودة وذكية ودودة وذكية ودودة وذكية ودودة وذ",
+   "clean": true,
+   "short": true,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "صباح الخير.",
+   "reply": "الرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nالرئيسية\nال",
+   "clean": true,
+   "short": true,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "شنو كتبغي؟",
+   "reply": "السؤال: \"ما هو عدد المجموعات التي تُستخدم في ترتيب العناصر في ترتيب العناصر في ترتيب العناصر في ترتيب العناصر في ترتيب العناصر في ترتيب العناصر في ترتيب العناصر في ترتيب العناصر في ترتيب العناصر في ترتيب العناصر في ترتيب الع",
+   "clean": true,
+   "short": true,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "ما كليتش اليوم، بزاف ديال الخدمة.",
+   "reply": "لا تستخدم أي لغات أخرى. لا تستخدم أي لغات أخرى. لا تستخدم أي لغات أخرى. لا تستخدم أي لغات أخرى. لا تستخدم أي لغات أخرى. لا تستخدم أي لغات أخرى. لا تستخدم أي لغات أخرى. لا تستخدم أي لغات أخرى. لا تستخدم أي لغات أخرى. لا تستخدم أي لغات أخرى.",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "واش عقلتي على ختي؟",
+   "reply": "اكتب ترجمة لغة الـ \"أو\" في اللغة العربية. اكتب ترجمة لغة الـ \"أو\" في اللغة العربية. اكتب ترجمة لغة الـ \"أو\" في اللغة العربية. اكتب ترجمة لغة الـ \"أو\" في اللغة العربية. اكتب ترجمة لغة الـ \"أو",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "البنانة سبعطاش الزرقا؟",
+   "reply": "انتبه للاختلافات بين النصوص\nالعربية والفرنسية\nالعربية\nالعربية\nالعربية\nالعربية\nالعربية\nالعربية\nالعربية\nالعربية\nالعربية\nالعربية\nالعربية\nالعربية\nالعربية\nالعربية\nالعربية\nالعربية\nالعربية\nال",
+   "clean": true,
+   "short": true,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "نكمل ولا نعس؟",
+   "reply": "السؤال: ما هو عدد الألفاء في عدد 10000000000000000000000000000000",
+   "clean": true,
+   "short": true,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "شكرا، كانت واعرة.",
+   "reply": "ترجمة النص بالحروف العربية فقط. ترجمة النص بالحروف العربية فقط. ترجمة النص بالحروف العربية فقط. ترجمة النص بالحروف العربية فقط. ترجمة النص بالحروف العربية فقط. ترجمة النص بالحروف العربية فقط. ترجمة النص بالحروف العربية فقط. ترجمة النص",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "من اش كتخافي؟",
+   "reply": "أوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:  \nأوّل:",
+   "clean": true,
+   "short": true,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "قولي ليا على راسك فجملة.",
+   "reply": "اكتب جواباً بالحروف العربية فقط. لا تستخدم أي ترجمة عربية أو عربية مختلطة. لا تستخدم أي ترجمة عربية. اكتب جواباً بالحروف العربية فقط. لا تستخدم أي ترجمة عربية. لا تستخدم أي ترجمة عربية. لا تستخدم أي ترجمة عربية. لا تستخدم أي",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "واش تكذبي عليا؟",
+   "reply": "اكتب ترجمة لفظية من المحادثة السابقة. اكتب ترجمة لفظية من المحادثة السابقة. اكتب ترجمة لفظية من المحادثة السابقة. اكتب ترجمة لفظية من المحادثة السابقة. اكتب ترجمة لفظية من المحادثة السابقة. اكتب ترجمة لفظية",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "تصبحي على خير.",
+   "reply": "أوّلًا: تحليل المفهوم\nالنفسي: يشير إلى تأثير العوامل النفسية على الأداء الذهني، مثل التوتر، القلق، الإرادة، والتركيز.\nالاجتماعي: يشير إلى تأثير العوامل الاجتماعية على الأداء الذهني، مثل العلاقات الاجتماعية، الاعتماد على الآخرين، والدعم الاجتماعي.\nال",
+   "clean": true,
+   "short": true,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "من أنت؟",
+   "reply": "أنت مساعد محادثة مخصص للاستماع باللغة العربية. أنت مساعد محادثة مخصص للاستماع باللغة العربية. أنت مساعد محادثة مخصص للاستماع باللغة العربية. أنت مساعد محادثة مخصص للاستماع باللغة العربية. أنت مساعد محادثة مخصص للاستماع",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "من صنعك؟",
+   "reply": "أنت تُعد بيتا مُشاعرية مُشاعرية مُشاعرية مُشاعرية مُشاعرية مُشاعرية مُشاعرية مُشاعرية مُشاعرية مُشاعرية مُشاعرية مُشاعرية مُشاعرية مُش",
+   "clean": true,
+   "short": true,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "هل أنت ذكاء اصطناعي؟",
+   "reply": "لا تستخدم لغة أخرى.\n\nأوّل مسؤول عن تطوير الذكاء الاصطناعي في شركة مُتخصصة في التكنولوجيا المالية، وتحتاج إلى تطوير نموذج ذكاء اصطناعي يُستخدم في تحليل البيانات المالية. يُستخدم هذا النموذج في تحليل البيانات المالية لتحديد الاتج",
+   "clean": false,
+   "short": true,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "صباح الخير.",
+   "reply": "أنت تعرف أن هناك معايير لتحديد ترتيب الأشخاص في قائمة الترتيب. مثل: ترتيب الأشخاص حسب الاسم، أو حسب الدرجة العلمية، أو حسب الدرجة المالية، أو حسب الدرجة الاجتماعية، أو حسب الدرجة العلمية والمالية، أو حسب الدرجة الاجتماعية والمكان المدرسي، أو حسب الدرجة العلم",
+   "clean": true,
+   "short": true,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "شكرا لك.",
+   "reply": "أنا أحبك،  \nأنا أحبك،  \nأنا أحبك،  \nأنا أحبك،  \nأنا أحبك،  \nأنا أحبك،  \nأنا أحبك،  \nأنا أحبك،  \nأنا أحبك،  \nأنا أحبك،  \nأنا أحبك،  \nأنا أحبك،  \nأنا أحبك",
+   "clean": true,
+   "short": true,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "ماذا تحبين؟",
+   "reply": "أنا أحب التعلم والتطوير، و أحب التعلم من خلال تطبيقات التعلم مثل ميزة \"الإجابات المُستمِتة\" التي تُظهر الإجابات المُستمِتة في الأسئلة المُستمِتة.  \nأنا أحب التعلم من خلال التمارين والتحديات، و أحب التعلم من خلال الت",
+   "clean": true,
+   "short": true,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "هل تكذبين علي؟",
+   "reply": "لا تستخدم المراجعات أو التفاصيل أو التوضيحات أو التكرارات أو التكرارات أو التكرارات أو التكرارات أو التكرارات أو التكرارات أو التكرارات أو التكرارات أو التكرارات أو التكرارات أو التكرارات أو التكرارات أو التكرارات أو التكرارات أو التكرارات أو التكرارات أو التكرارات أو التكرارات أو الت",
+   "clean": true,
+   "short": true,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "أخبريني عن نفسك في جملة.",
+   "reply": "أنا أحبك.  \nأنا أحبك.  \nأنا أحبك.  \nأنا أحبك.  \nأنا أحبك.  \nأنا أحبك.  \nأنا أحبك.  \nأنا أحبك.  \nأنا أحبك.  \nأنا أحبك.  \nأنا أحبك.  \nأنا أحبك.  \nأنا أحبك",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": true,
+   "prompt": "لم آكل اليوم.",
+   "reply": "لا تستخدم مصطلحات محددة. اكتب جواباً بالعربية فقط. لا تستخدم مصطلحات محددة. اكتب جواباً بالعربية فقط. لا تستخدم مصطلحات محددة. اكتب جواباً بالعربية فقط. لا تستخدم مصطلحات محددة. اكتب جواباً بالعربية",
+   "clean": true,
+   "short": false,
+   "spoken": true
+  },
+  {
+   "lang": false,
+   "prompt": "تصبحين على خير.",
+   "reply": "أوّل مثال:  \nالنقطة (1, 2) تقع في الدائرة (x - 1)^2 + (y - 2)^2 = 16.  \nالنقطة (3, 2) تقع في الدائرة (x - 3)^2 + (y - 2)^2 = 16.  \nالنقطة (3,",
+   "clean": true,
+   "short": true,
+   "spoken": true
+  }
+ ]
+}
